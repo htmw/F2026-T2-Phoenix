@@ -122,7 +122,7 @@ Never commit `.env`.
 docker compose up --build -d
 ```
 
-Production URL (when live): see pending row in [`MISSING_SUBMISSION_FILES.md`](MISSING_SUBMISSION_FILES.md).
+Production URL: https://agent-mesh-web.onrender.com
 
 ## Docs & deliverables
 
