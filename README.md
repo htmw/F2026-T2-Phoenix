@@ -134,10 +134,8 @@ Production URL (when live): see pending row in [`MISSING_SUBMISSION_FILES.md`](M
 | Interface system | [`DESIGN.md`](DESIGN.md) |
 | UX rebuild plan | [`docs/UX_REBUILD_PLAN.md`](docs/UX_REBUILD_PLAN.md) |
 | Sprint 0–2 audit | [`docs/AUDIT_CHECKLIST_SPRINT0-2.md`](docs/AUDIT_CHECKLIST_SPRINT0-2.md) |
-| Missing / pending files (ready links) | [`MISSING_SUBMISSION_FILES.md`](MISSING_SUBMISSION_FILES.md) |
 | Technical paper (owner upload) | [`docs/paper/CS691_Technical_Paper.pdf`](docs/paper/CS691_Technical_Paper.pdf) |
 
-Course remote is **read-only** reference only: https://github.com/htmw/F2026-T2-Phoenix
 
 ## Development
 
