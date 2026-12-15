@@ -347,6 +347,24 @@ From Sprint 0 — *Who we're building Agent Mesh for*:
 #### Sprint 3
 - [View Sprint 3 Test Cases as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/agile/test-cases/AgentMesh_Sprint3_TestCases.pdf) | [Download as Excel Workbook](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/agile/test-cases/AgentMesh_Sprint3_TestCases.xlsx)
 
+## Application Manuals
+
+### User Manual
+- [View User Manual as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_User_Manual.pdf)
+- [Download User Manual as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_User_Manual.docx)
+
+### Deployment Manual
+- [View Deployment Manual as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_Deployment_Manual.pdf)
+- [Download Deployment Manual as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_Deployment_Manual.docx)
+
+### API Documentation
+- [View API Documentation as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_API_Documentation.pdf)
+- [Download API Documentation as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_API_Documentation.docx)
+
+### Agent Mesh Technical Paper
+- [View Technical Paper as PDF](https://github.com/htmw/F2026-T2-Phoenix/blob/main/docs/wiki/AgentMesh_Technical_Paper_IEEE.pdf)
+- [Download Technical Paper as Word Document](https://github.com/htmw/F2026-T2-Phoenix/raw/main/docs/wiki/AgentMesh_Technical_Paper_IEEE.docx)
+
 ## Source Code
 
 - [Frontend](https://github.com/htmw/F2026-T2-Phoenix/tree/main/frontend)
@@ -369,5 +387,3 @@ docker compose up --build
 | http://localhost:3000/login | Sign in |
 | http://localhost:3000/office | Workspace |
 | http://localhost:8000/docs | API docs |
-
-> **CS 691 technical paper:** not authored in-repo; owner will supply separately at `docs/paper/CS691_Technical_Paper.pdf`.
